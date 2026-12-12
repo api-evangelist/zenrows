@@ -85,6 +85,12 @@ Everything profiled for ZenRows is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Zenrows Webhooks](https://apis.io/asyncapis/zenrows/zenrows-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -95,7 +101,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Zenrows Agentic Access](https://apis.io/agentic-access/zenrows/zenrows-agentic-access/)
+- [ZenRows Agentic Access](https://apis.io/agentic-access/zenrows/zenrows-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -107,7 +113,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Zenrows Scrape Request Structure](https://apis.io/json-structure/zenrows/zenrows-scrape-request-structure/)
+- [ZenRows Scrape Request Structure](https://apis.io/json-structure/zenrows/zenrows-scrape-request-structure/)
 
 #### JSON-LD (1)
 
@@ -125,7 +131,7 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Zenrows Scrape Url Example](https://apis.io/examples/zenrows/zenrows-scrape-url-example/)
+- [ZenRows Scrape Url Example](https://apis.io/examples/zenrows/zenrows-scrape-url-example/)
 
 #### Collections (3)
 
@@ -142,30 +148,31 @@ Spectral rulesets for the provider's contracts.
 - [ZenRows — jsonschema rules](https://apis.io/rules/zenrows/zenrows-jsonschema-spectral-rules/)
 - [ZenRows API Rules](https://apis.io/rules/zenrows/zenrows-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Zenrows Authentication](https://apis.io/security/zenrows/zenrows-authentication/)
-- [Zenrows Domain Security](https://apis.io/security/zenrows/zenrows-domain-security/)
+- [ZenRows Authentication](https://apis.io/security/zenrows/zenrows-authentication/)
+- [ZenRows Domain Security](https://apis.io/security/zenrows/zenrows-domain-security/)
+- [ZenRows Vulnerability Disclosure](https://apis.io/security/zenrows/zenrows-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Zenrows Plans Pricing](https://apis.io/plans/zenrows/zenrows-plans-pricing/)
+- [ZenRows Plans Pricing](https://apis.io/plans/zenrows/zenrows-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Zenrows Rate Limits](https://apis.io/rate-limits/zenrows/zenrows-rate-limits/)
+- [ZenRows Rate Limits](https://apis.io/rate-limits/zenrows/zenrows-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Zenrows Finops](https://apis.io/finops/zenrows/zenrows-finops/)
+- [ZenRows Finops](https://apis.io/finops/zenrows/zenrows-finops/)
 
 ## Where to find this API
 
@@ -173,24 +180,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.zenrows.com/)
 - [Documentation](https://docs.zenrows.com/)
+- [Getting started](https://docs.zenrows.com/first-steps/getting-started-guide)
+- [API reference](https://docs.zenrows.com/api-reference)
 - [Pricing](https://www.zenrows.com/pricing)
-- [Changelog](https://eu.intercom.news/zenrows)
 - [Blog](https://www.zenrows.com/blog)
+- [Security](https://www.zenrows.com/legal/information-security-policy)
+- [Trust centre](https://trust.zenrows.com/)
+- [Terms of service](https://www.zenrows.com/legal/terms)
+- [Privacy policy](https://www.zenrows.com/legal/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 33.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 34.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 57.5 |
+| Contract quality | 62.6 |
 | Contract governance | 27.3 |
-| Operational transparency | 28.9 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 25.0 |
+| Access clarity | 25.5 |
 
-**Agent readiness 35.6** — agent-ready
+**Agent readiness 54.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -198,7 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | verified |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
@@ -206,17 +218,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zenrows/](https://apis.io/providers/zenrows/).
 
