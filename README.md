@@ -72,7 +72,7 @@ ZenRows is a Spanish web scraping platform headquartered in Madrid that lets dev
 
 Everything profiled for ZenRows is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zenrows/](https://apis.io/providers/zenrows/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (12)
 
 - [ZenRows Scraping Browser](https://apis.io/apis/zenrows/scraping-browser/) — Cloud headless browser exposed over WebSocket at wss://browser.zenrows.com?apikey=KEY, compatible with Playwright, Puppeteer, and the underlying Chrome…
 - [ZenRows Residential Proxies](https://apis.io/apis/zenrows/residential-proxies/) — HTTP and SOCKS5 residential proxy network with 55M+ IPs across 190+ countries, username/password authentication, country and world-region targeting (e.g.…
@@ -80,6 +80,12 @@ Everything profiled for ZenRows is published on APIs.io rather than in this repo
 - [ZenRows MCP Server](https://apis.io/apis/zenrows/mcp/) — Official ZenRows Model Context Protocol server that exposes the scraping platform to AI assistants. Available as a remote hosted server at…
 - [ZenRows SDKs](https://apis.io/apis/zenrows/sdks/) — First-party SDKs that wrap the Universal Scraper API and Residential Proxies with automatic retries, exponential backoff, concurrency helpers, and ergonomic…
 - [ZenRows Universal Scraper API](https://apis.io/apis/zenrows/zenrows-universal-scraper-api/) — Scrape any URL with anti-bot bypass and optional rendering.
+- [ZenRows Account API](https://apis.io/apis/zenrows/zenrows-account-api/) — Plan, credits and concurrency for the calling key.
+- [ZenRows Batch API](https://apis.io/apis/zenrows/zenrows-batch-api/) — Submit many URLs as one job and collect the results.
+- [ZenRows Crawl API](https://apis.io/apis/zenrows/zenrows-crawl-api/) — Collect the URLs behind one start page, and each page's HTML when asked.
+- [ZenRows Extract API](https://apis.io/apis/zenrows/zenrows-extract-api/) — Which domains Extract serves, and getting a new one prepared.
+- [ZenRows Fetch API](https://apis.io/apis/zenrows/zenrows-fetch-api/) — Retrieve one page, optionally rendered, proxied, converted or extracted.
+- [ZenRows Onboarding API](https://apis.io/apis/zenrows/zenrows-onboarding-api/) — Get a working key with no human in the loop.
 
 ### Published properties
 
